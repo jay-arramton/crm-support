@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz Control — Support</title>
+    <meta name="description" content="Official support page for the Biz Control iOS app. Get help, report bugs, and submit feedback.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        header h1 { font-size: 2.2rem; margin-bottom: 8px; }
+        header p { opacity: 0.95; font-size: 1.05rem; }
+        main { padding: 30px; }
+        section { margin-bottom: 32px; }
+        h2 {
+            color: #4a5cb8;
+            font-size: 1.4rem;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f0f0f5;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 16px;
+        }
+        .contact-card {
+            background: #f7f8fc;
+            border-radius: 12px;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+        }
+        .contact-card strong { display: block; margin-bottom: 6px; color: #4a5cb8; }
+        .contact-card a {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .contact-card a:hover { text-decoration: underline; }
+        .faq-item {
+            background: #f7f8fc;
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+        }
+        .faq-item strong { color: #4a5cb8; display: block; margin-bottom: 6px; }
+        form { display: flex; flex-direction: column; gap: 16px; }
+        label { font-weight: 600; color: #555; font-size: 0.95rem; }
+        input, textarea, select {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #d8dae5;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border 0.2s, box-shadow 0.2s;
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+        }
+        textarea { resize: vertical; min-height: 120px; }
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            border: none;
+            padding: 14px 24px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.1s, box-shadow 0.2s;
+        }
+        button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+        button:active { transform: translateY(0); }
+        footer {
+            text-align: center;
+            padding: 24px;
+            background: #f7f8fc;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        .note {
+            background: #fff8e6;
+            border-left: 4px solid #f5b942;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Biz Control — Support</h1>
+            <p>We're here to help. Reach out anytime.</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Contact Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <strong>Email</strong>
+                        <a href="mailto:info@arramton.com">info@arramton.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <strong>Response Time</strong>
+                        <span>Within 24–48 business hours</span>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Submit Feedback</h2>
+                <p style="margin-bottom: 16px; color: #666;">
+                    Found a bug? Have a suggestion? Fill out the form below and we'll get back to you.
+                </p>
+
+                <!--
+                    IMPORTANT: Replace YOUR_FORM_ID below with your actual Formspree form ID.
+                    See the README in the GitHub repository for setup instructions.
+                -->
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div>
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    </div>
+
+                    <div>
+                        <label for="phone">Mobile Number (optional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 9876543210">
+                    </div>
+
+                    <div>
+                        <label for="category">Category</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select a category</option>
+                            <option value="bug">Bug Report</option>
+                            <option value="feature">Feature Request</option>
+                            <option value="account">Account Issue</option>
+                            <option value="payment">Payment / Subscription</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="device">Device &amp; iOS Version (optional)</label>
+                        <input type="text" id="device" name="device" placeholder="iPhone 14, iOS 17.5">
+                    </div>
+
+                    <div>
+                        <label for="appVersion">App Version (optional)</label>
+                        <input type="text" id="appVersion" name="appVersion" placeholder="1.0.0">
+                    </div>
+
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Describe your issue or feedback in detail..."></textarea>
+                    </div>
+
+                    <button type="submit">Send Feedback</button>
+
+                    <div class="note">
+                        Your message will be sent directly to our support team. We'll reply to the email address you provide.
+                    </div>
+                </form>
+            </section>
+
+            <section>
+                <h2>Frequently Asked Questions</h2>
+
+                <div class="faq-item">
+                    <strong>I'm not receiving the OTP. What should I do?</strong>
+                    Check your mobile number, country code, and network. Wait 60 seconds and tap Resend OTP. If it still fails, email us.
+                </div>
+
+                <div class="faq-item">
+                    <strong>How do I reset my password?</strong>
+                    Tap "Forgot Password" on the login screen and follow the OTP-based reset flow.
+                </div>
+
+                <div class="faq-item">
+                    <strong>How do I add staff to my business?</strong>
+                    Side Menu → Add Staff (or Invite Staff). Enter the details and send the invite.
+                </div>
+
+                <div class="faq-item">
+                    <strong>How do I delete my account?</strong>
+                    Email us from your registered email with the subject "Delete My Account". We process requests within 7 business days.
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Biz Control. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
